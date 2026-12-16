@@ -1,0 +1,42 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,discount_rate,status,payment_method
+1082,116,201,2026-12-07,4,799.0,0.05,Shipped,Net Banking
+1083,106,215,2026-12-03,2,1150.0,0.1,delivered,Net Banking
+1084,119,201,2026-11-29,1,799.0,0.1,delivered,Net Banking
+1085,106,202,2026-11-26,3,3499.0,0.05,delivered,Debit Card
+1086,111,213,2026-11-24,3,5499.0,0.05,Processing,Net Banking
+1087,101,218,2026-11-23,1,899.0,0.05,Shipped,UPI
+1088,101,208,2026-12-05,2,3299.0,0.0,delivered,Credit Card
+1089,116,204,2026-12-08,2,16499.0,0.05,delivered,Debit Card
+1090,106,204,2026-11-19,2,16499.0,0.05,Delivered,Debit Card
+1091,119,213,2026-11-22,4,5499.0,0.1,delivered,Credit Card
+1092,104,210,2026-12-11,1,699.0,0.1,delivered,COD
+1093,114,212,2026-12-06,1,2899.0,0.1,Delivered,Net Banking
+1094,116,204,2026-12-06,4,16499.0,0.05,Processing,Net Banking
+1095,105,214,2026-12-02,2,1250.0,0.1,Returned,Debit Card
+1096,120,218,2026-11-29,4,899.0,0.05,Processing,COD
+1097,109,211,2026-11-24,2,1599.0,0.0,Processing,Credit Card
+1098,115,213,2026-12-01,3,5499.0,0.0,Processing,Credit Card
+1099,116,207,2026-11-26,3,1999.0,0.05,delivered,COD
+1100,109,218,2026-11-22,1,899.0,0.1,delivered,Net Banking
+1101,116,218,2026-12-01,2,899.0,0.1,Delivered,Net Banking
+1102,115,201,2026-11-23,1,799.0,0.05,Delivered,Credit Card
+1103,110,212,2026-12-02,4,2899.0,0.1,Delivered,COD
+1104,111,212,2026-11-25,4,2899.0,0.05,delivered,UPI
+1105,107,211,2026-12-03,1,1599.0,0.1,Returned,Credit Card
+1106,107,207,2026-12-09,4,1999.0,0.05,Delivered,COD
+1107,120,210,2026-11-25,1,699.0,0.0,delivered,Credit Card
+1108,110,201,2026-11-17,2,799.0,0.05,Returned,COD
+1109,110,205,2026-12-13,4,5999.0,0.0,delivered,Debit Card
+1110,116,216,2026-11-21,4,499.0,0.05,Returned,Debit Card
+1111,116,204,2026-12-01,1,16499.0,0.05,delivered,UPI
+1112,105,205,2026-11-23,3,5999.0,0.0,delivered,Net Banking
+1113,120,208,2026-12-15,4,3299.0,0.05,Delivered,COD
+1114,114,210,2026-12-09,1,699.0,0.1,delivered,Credit Card
+1115,107,209,2026-11-23,1,1499.0,0.0,delivered,UPI
+1116,106,201,2026-12-08,4,799.0,0.05,Delivered,Debit Card
+1117,102,208,2026-11-25,3,3299.0,0.1,Shipped,Net Banking
+1118,103,208,2026-12-04,3,3299.0,0.1,Shipped,Credit Card
+1119,114,204,2026-11-20,2,16499.0,0.1,Cancelled,Credit Card
+1120,103,202,2026-12-05,2,3499.0,0.05,Shipped,COD
+1121,110,215,2026-12-08,1,1150.0,0.05,Delivered,Net Banking
+1010,106,212,2026-11-12,3,2899.0,0.05,Delivered,UPI

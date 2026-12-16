@@ -1,0 +1,20 @@
+product_id,product_name,category,sub_category,unit_price,cost_price
+201,Wireless Mouse,electronics,Peripherals,799.0,420.0
+202,Mechanical Keyboard,Electronics,Peripherals,3499.0,2100.0
+203,USB-C Hub 7-in-1,Electronics,Accessories,1899.0,980.0
+204,27-inch IPS Monitor,Electronics,Monitors,16499.0,12200.0
+205,Noise Cancelling Headphones,Electronics,Audio,5999.0,3600.0
+206, Cotton Crew T-Shirt ,apparel,Tops,599.0,250.0
+207,Slim Fit Denim Jeans,Apparel,Bottoms,1999.0,950.0
+208,Running Sneakers,Apparel,Footwear,3299.0,1750.0
+209,Lightweight Hoodie,Apparel,Outerwear,1499.0,720.0
+210,Stainless Steel Water Bottle,Home & Kitchen,Drinkware,699.0,300.0
+211,French Press Coffee Maker,home & kitchen,Appliances,1599.0,820.0
+212,Ceramic Dinner Set (12pc),Home & Kitchen,Dining,2899.0,1600.0
+213,Air Fryer 4.5L,Home & Kitchen,Appliances,5499.0,3400.0
+214,Designing Data-Intensive Apps,Books,Technology,1250.0,750.0
+215,Spark: The Definitive Guide,Books,Technology,1150.0,680.0
+216,Atomic Habits,books,Self-Help,499.0,220.0
+217,Laptop Backpack 25L,Accessories,Bags,2199.0,1100.0
+218,Leather Wallet,Accessories,Everyday Carry,899.0,410.0
+201,Wireless Mouse,Electronics,Peripherals,799.0,420.0

@@ -1,0 +1,84 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,discount_rate,status,payment_method
+1001,104,201,2026-10-15,3,799.0,0.05,delivered,UPI
+1002,118,203,2026-10-03,5,1899.0,0.15,delivered,Credit Card
+1003,108,217,2026-11-05,5,2199.0,0.0,delivered,COD
+1004,114,208,2026-10-01,4,3299.0,0.1,Shipped,Credit Card
+1005,114,211,2026-10-14,3,1599.0,0.05,Cancelled,Debit Card
+1006,104,203,2026-10-23,4,1899.0,0.0,Processing,COD
+1007,109,202,2026-10-25,4,3499.0,0.0,delivered,Debit Card
+1008,120,212,2026-11-15,5,2899.0,0.05,delivered,Credit Card
+1009,110,203,2026-10-25,2,1899.0,0.0,delivered,Debit Card
+1010,106,212,2026-11-12,3,2899.0,0.05,delivered,UPI
+1011,120,206,2026-10-11,5,599.0,0.05,Delivered,Debit Card
+1012,118,208,2026-10-15,3,3299.0,0.0,Processing,Debit Card
+1013,113,209,2026-11-06,1,1499.0,0.05,Processing,Debit Card
+1014,107,216,2026-10-10,4,499.0,0.15,delivered,Credit Card
+1015,118,218,2026-11-07,3,899.0,0.15,Delivered,Credit Card
+1016,105,217,2026-10-04,4,2199.0,0.0,Processing,Credit Card
+1017,106,214,2026-10-25,5,1250.0,0.0,Delivered,Net Banking
+1018,117,209,2026-11-13,5,1499.0,0.0,Shipped,COD
+1019,109,211,2026-10-28,1,1599.0,0.1,delivered,UPI
+1020,109,217,2026-11-10,2,2199.0,0.0,delivered,COD
+1021,120,207,2026-10-11,2,1999.0,0.1,Delivered,COD
+1022,101,211,2026-10-08,4,1599.0,0.0,Cancelled,Debit Card
+1023,108,202,2026-10-06,2,3499.0,0.0,Shipped,UPI
+1024,118,205,2026-11-05,2,5999.0,0.15,delivered,COD
+1025,120,214,2026-11-15,2,1250.0,0.05,delivered,Debit Card
+1026,115,217,2026-10-16,4,2199.0,0.0,delivered,Debit Card
+1027,101,218,2026-10-01,2,899.0,0.05,delivered,UPI
+1028,108,203,2026-10-05,1,1899.0,0.1,Delivered,Debit Card
+1029,116,207,2026-11-06,5,1999.0,0.05,Delivered,Credit Card
+1030,116,214,2026-10-07,2,1250.0,0.0,Shipped,Debit Card
+1031,114,214,2026-11-13,4,1250.0,0.0,Shipped,UPI
+1032,102,213,2026-10-16,3,5499.0,0.0,delivered,COD
+1033,115,205,2026-10-18,4,5999.0,0.05,Delivered,UPI
+1034,115,218,2026-11-11,1,899.0,0.0,Returned,UPI
+1035,103,208,2026-11-01,2,3299.0,0.15,Delivered,Net Banking
+1036,102,206,2026-10-25,4,599.0,0.0,delivered,Net Banking
+1037,110,214,2026-10-10,5,1250.0,0.15,delivered,Credit Card
+1038,102,218,2026-10-04,1,899.0,0.1,delivered,Net Banking
+1039,117,217,2026-11-02,2,2199.0,0.0,delivered,Credit Card
+1040,103,203,2026-10-08,2,1899.0,0.15,Cancelled,COD
+1041,108,202,2026-10-27,5,3499.0,0.0,Shipped,COD
+1042,117,211,2026-11-12,3,1599.0,0.05,Shipped,Credit Card
+1043,109,213,2026-10-30,2,5499.0,0.1,delivered,UPI
+1044,101,215,2026-10-05,5,1150.0,0.0,Delivered,COD
+1045,109,205,2026-10-16,3,5999.0,0.0,Delivered,Credit Card
+1046,115,218,2026-11-12,3,899.0,0.0,Processing,Debit Card
+1047,104,205,2026-10-07,3,5999.0,0.0,Shipped,Credit Card
+1048,109,210,2026-11-15,5,699.0,0.05,delivered,Debit Card
+1049,117,216,2026-10-06,3,499.0,0.0,Delivered,Debit Card
+1050,102,201,2026-11-10,3,799.0,0.05,Returned,Credit Card
+1051,115,218,2026-10-08,4,899.0,0.0,delivered,Credit Card
+1052,118,202,2026-10-28,3,3499.0,0.05,delivered,Debit Card
+1053,112,202,2026-11-13,3,3499.0,0.05,delivered,UPI
+1054,112,218,2026-10-16,4,899.0,0.05,Processing,Credit Card
+1055,114,201,2026-10-27,2,799.0,0.1,Processing,Credit Card
+1056,109,206,2026-10-03,1,599.0,0.15,Processing,Credit Card
+1057,107,215,2026-10-15,3,1150.0,0.1,delivered,Credit Card
+1058,113,211,2026-10-18,3,1599.0,0.0,Delivered,COD
+1059,113,218,2026-10-08,3,899.0,0.0,Processing,Debit Card
+1060,106,209,2026-11-08,1,1499.0,0.0,Delivered,Debit Card
+1061,114,217,2026-11-06,1,2199.0,0.15,delivered,UPI
+1062,114,201,2026-10-24,5,799.0,0.05,Delivered,Debit Card
+1063,120,211,2026-11-02,1,1599.0,0.1,delivered,Net Banking
+1064,111,213,2026-10-13,3,5499.0,0.05,Delivered,Net Banking
+1065,106,210,2026-10-20,4,699.0,0.0,delivered,Net Banking
+1066,119,211,2026-10-29,4,1599.0,0.15,Shipped,COD
+1067,116,206,2026-11-02,1,599.0,0.1,Shipped,COD
+1068,111,203,2026-10-15,2,1899.0,0.1,Processing,Credit Card
+1069,101,202,2026-11-09,2,3499.0,0.15,Processing,UPI
+1070,115,214,2026-11-15,5,1250.0,0.05,Shipped,Net Banking
+1071,113,208,2026-10-07,2,3299.0,0.0,Shipped,Credit Card
+1072,106,217,2026-11-05,4,2199.0,0.0,delivered,UPI
+1073,115,205,2026-10-29,4,5999.0,0.1,Delivered,COD
+1074,114,218,2026-10-31,4,899.0,0.05,Delivered,Credit Card
+1075,109,217,2026-10-18,4,2199.0,0.05,Delivered,Debit Card
+1076,108,209,2026-11-04,3,1499.0,0.1,delivered,Credit Card
+1077,108,213,2026-10-05,2,5499.0,0.05,Delivered,Debit Card
+1078,118,215,2026-10-14,4,1150.0,0.0,Processing,Net Banking
+1079,119,201,2026-10-31,5,799.0,0.15,delivered,Debit Card
+1080,110,213,2026-11-01,4,5499.0,0.05,delivered,Net Banking
+1081,103,202,2026-11-10,-2,3499.0,0.0,Delivered,UPI
+,104,205,2026-11-11,1,5999.0,0.1,Delivered,Credit Card
+1005,114,211,2026-10-14,3,1599.0,0.05,Delivered,Debit Card

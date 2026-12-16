@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated Lakehouse Delta tables & logs
+lakehouse/
+logs/
+
+# Jupyter & IDE artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

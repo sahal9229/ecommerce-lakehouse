@@ -1,0 +1,22 @@
+customer_id,customer_name,email,city,state,segment,signup_date
+101, Rahul Sharma ,rahul.sharma@example.com,kochi,Kerala,consumer,2025-01-15
+102,Arun Nair,ARUN.NAIR@EXAMPLE.COM,Bengaluru ,Karnataka,Corporate,2025-02-10
+103,Sahal Mohamed,sahal.m@example.com,Calicut,kerala,Consumer,2025-03-04
+104,Nikhil Menon,nikhil.menon@example.com,Mumbai,Maharashtra,Home Office,2025-03-22
+105,Ananya Iyer,ananya.iyer@example.com,Chennai,Tamil Nadu,Consumer,2025-04-08
+106,Vikram Reddy,vikram.r@example.com,Hyderabad,Telangana,Corporate,2025-05-19
+107,Meera Krishnan,meera.k@example.com,Trivandrum,Kerala,Consumer,2025-06-11
+108,Karthik Rao,karthik.rao@example.com,Pune,Maharashtra,Home Office,2025-07-03
+109,Divya Pillai,divya.p@example.com,Kochi,Kerala,Consumer,2025-08-14
+110,Rohan Verma,rohan.v@example.com,Delhi,Delhi,Corporate,2025-09-01
+111,Sneha Joseph,sneha.j@example.com,Thrissur,Kerala,Consumer,2025-09-25
+112,Aditya Joshi,aditya.j@example.com,Jaipur,Rajasthan,Home Office,2025-10-12
+113,Pooja Deshmukh,pooja.d@example.com,Nagpur,Maharashtra,Consumer,2025-11-02
+114,Farhan Ali,farhan.ali@example.com,Lucknow,Uttar Pradesh,Corporate,2025-11-28
+115,Neha Kapoor,neha.k@example.com,Chandigarh,Punjab,Consumer,2026-01-09
+116,Siddharth Das,siddharth.d@example.com,Kolkata,West Bengal,Home Office,2026-02-14
+117,Lakshmi Menon,lakshmi.m@example.com,Kottayam,Kerala,Consumer,2026-03-19
+118,Pranav Kulkarni,pranav.k@example.com,Pune,Maharashtra,Corporate,2026-04-21
+119,Aishwarya Bhat,aishwarya.b@example.com,Mangalore,Karnataka,Consumer,2026-05-15
+120,Zaid Khan,zaid.khan@example.com,Ahmedabad,Gujarat,Home Office,2026-06-30
+101,Rahul Sharma,rahul.sharma@example.com,Kochi,Kerala,Consumer,2025-01-15
